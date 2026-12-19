@@ -1,4 +1,5 @@
 name: Cloud Build
+run-name: Cloud build ${{ inputs.project_branch }}
 
 # Repeatable cloud compiler: the app pushes a project as a branch,
 # then dispatches this workflow. Pinned JDK, the project's own Gradle
