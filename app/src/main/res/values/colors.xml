@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- GhostLog custom color palette using a cyberpunk/glassmorphism aesthetic -->
+    <!-- Base colors -->
+    <color name="ghost_black">#000000</color>
+    <color name="neon_cyan">#00F3FF</color>
+    <color name="neon_purple">#BD00FF</color>
+    <!-- A translucent white used for glass-like surfaces (alpha = 10%) -->
+    <color name="glass_surface">#1AFFFFFF</color>
+    <!-- Primary text color on dark surfaces -->
+    <color name="text_primary">#E0E0E0</color>
+    <!-- Divider color for list separators -->
+    <color name="divider">#2A2A2A</color>
+
+    <!-- Material 3 semantic colors mapped to our palette -->
+    <color name="primary">@color/neon_cyan</color>
+    <color name="onPrimary">@color/ghost_black</color>
+    <color name="primaryContainer">@color/glass_surface</color>
+    <color name="onPrimaryContainer">@color/neon_cyan</color>
+
+    <color name="secondary">@color/neon_purple</color>
+    <color name="onSecondary">@color/ghost_black</color>
+    <color name="secondaryContainer">@color/glass_surface</color>
+    <color name="onSecondaryContainer">@color/neon_purple</color>
+
+    <color name="tertiary">@color/neon_purple</color>
+    <color name="onTertiary">@color/ghost_black</color>
+    <color name="tertiaryContainer">@color/glass_surface</color>
+    <color name="onTertiaryContainer">@color/neon_purple</color>
+
+    <!-- Error colors remain similar to Material defaults -->
+    <color name="error">#CF6679</color>
+    <color name="onError">@color/ghost_black</color>
+    <color name="errorContainer">#8B0000</color>
+    <color name="onErrorContainer">@color/error</color>
+
+    <!-- Neutral surfaces and backgrounds -->
+    <color name="background">@color/ghost_black</color>
+    <color name="onBackground">@color/text_primary</color>
+    <color name="surface">@color/glass_surface</color>
+    <color name="onSurface">@color/text_primary</color>
+    <color name="surfaceVariant">@color/glass_surface</color>
+    <color name="onSurfaceVariant">@color/text_primary</color>
+    <color name="outline">@color/neon_cyan</color>
+    <color name="inverseOnSurface">@color/ghost_black</color>
+    <color name="inverseSurface">@color/text_primary</color>
+
+    <!-- Legacy color names used in layouts -->
+    <color name="white">#FFFFFF</color>
+</resources>

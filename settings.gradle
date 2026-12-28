@@ -1,0 +1,4 @@
+rootProject.name = "TextGuard"
+
+// Include the app module.  All of the application code lives here.
+include(":app")
