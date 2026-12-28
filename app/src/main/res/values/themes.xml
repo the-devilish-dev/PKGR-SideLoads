@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base theme for GhostLog using Material3.  The DayNight variant
+         automatically applies dark colors when the system is in dark mode. -->
+<style name="Theme.GhostLog" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand colors mapped to neon cyan and purple -->
+        <item name="colorPrimary">@color/neon_cyan</item>
+        <item name="colorOnPrimary">@color/ghost_black</item>
+        <item name="colorPrimaryContainer">@color/glass_surface</item>
+        <item name="colorOnPrimaryContainer">@color/neon_cyan</item>
+
+        <item name="colorSecondary">@color/neon_purple</item>
+        <item name="colorOnSecondary">@color/ghost_black</item>
+        <item name="colorSecondaryContainer">@color/glass_surface</item>
+        <item name="colorOnSecondaryContainer">@color/neon_purple</item>
+
+        <!-- Tertiary colours reuse purple accent -->
+        <item name="colorTertiary">@color/neon_purple</item>
+        <item name="colorOnTertiary">@color/ghost_black</item>
+        <item name="colorTertiaryContainer">@color/glass_surface</item>
+        <item name="colorOnTertiaryContainer">@color/neon_purple</item>
+
+        <!-- Error colours for consistency with Material design -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/onError</item>
+        <item name="colorErrorContainer">@color/errorContainer</item>
+        <item name="colorOnErrorContainer">@color/onErrorContainer</item>
+
+        <!-- Neutral surfaces: dark backgrounds with translucent cards -->
+        <item name="colorBackground">@color/ghost_black</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorSurface">@color/glass_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/glass_surface</item>
+        <item name="colorOnSurfaceVariant">@color/text_primary</item>
+        <item name="colorOutline">@color/neon_cyan</item>
+
+        <!-- Disable the default action bar since we provide our own toolbar. -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

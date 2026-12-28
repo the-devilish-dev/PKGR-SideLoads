@@ -1,0 +1,31 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+// This file configures the repositories and classpath dependencies that are used by Gradle.
+buildscript {
+    repositories {
+        // Use Google's Maven repository for Android tooling and Jetpack libraries.
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // Android Gradle plugin used to build the app. Version 8.2.0 supports
+        // targeting API level 34 (Android 14).
+        classpath("com.android.tools.build:gradle:8.2.0")
+        // Kotlin Gradle plugin used to compile Kotlin source. Align the
+        // Kotlin version with the one used by the Android plugin.
+        classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.20")
+    }
+}
+
+// Configure repositories for all projects.  Individual modules can add
+// additional repositories if needed.
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// Declare clean task for convenience.
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Configuration file for the TextMonitoringService.  This XML tells the
+    Android system which accessibility events the service is interested in
+    (TYPE_VIEW_TEXT_CHANGED) and specifies other capabilities such as
+    retrieving window content.  The description attribute references a
+    string resource shown to the user in the accessibility settings screen.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeViewTextChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="true"
+    android:notificationTimeout="100"
+    android:settingsActivity="com.example.textguard.ui.SettingsActivity"
+    android:description="@string/accessibility_service_description" />
