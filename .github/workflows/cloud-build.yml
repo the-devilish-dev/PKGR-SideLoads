@@ -69,6 +69,7 @@ jobs:
           # Modern AGP rejects the package attribute in AndroidManifest.xml;
           # the namespace in build.gradle is authoritative. Strip it if present.
           find . -path '*/src/main/AndroidManifest.xml' -exec sed -i 's/ package="[^"]*"//' {} +
+          find . -path '*/res/values*/themes.xml' -exec sed -i 's/name="colorBackground"/name="android:colorBackground"/g' {} +
           if [ -f ./gradlew ]; then
             chmod +x ./gradlew
             ./gradlew "${{ inputs.build_task }}" --stacktrace
