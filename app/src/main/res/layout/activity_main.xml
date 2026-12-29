@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Main screen for GhostLog using a cyberpunk/glassmorphism aesthetic.
+    The root ConstraintLayout sets a dark background and monospace font to
+    evoke a terminal feel.  A CardView provides a translucent glass
+    container for the RecyclerView, and the floating action button
+    launches the settings screen.  Colours and radii are sourced from
+    the new colour palette defined in colors.xml.
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/ghost_black"
+    android:fontFamily="monospace">
+
+    <!-- Glass-like container for list content -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/snapshotCard"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/glass_surface"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/fab">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:padding="16dp" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- Floating action button tinted with neon cyan -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="24dp"
+        android:contentDescription="@string/settings"
+        app:srcCompat="@drawable/ic_settings_24"
+        app:tint="@color/neon_cyan"
+        app:backgroundTint="@color/glass_surface"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
